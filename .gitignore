@@ -1,0 +1,6 @@
+dataset/raw_images/
+__pycache__/
+*.h5
+*.npy
+saved_detections/
+venv/
